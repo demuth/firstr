@@ -17,7 +17,7 @@ carpentry: 'incubator'
 # carpentry_description: "Custom Carpentry"
 
 # Overall title for pages.
-title: 'Lesson Title'
+title: 'Test Lesson Build from R'
 
 # Date the lesson was created (YYYY-MM-DD, this is empty by default)
 created: '2026-07-29'
@@ -34,13 +34,14 @@ life_cycle: 'pre-alpha'
 license: 'CC-BY 4.0'
 
 # Link to the source repository for this lesson
-source: 'https://github.com/demuth/file3c4f74929ee9'
+#source: 'https://github.com/demuth/file3c4f74929ee9'
+source: 'https://github.com/demuth/firstr'
 
 # Default branch of your lesson
 branch: 'main'
 
 # Who to contact if there are any issues
-contact: 'team@carpentries.org'
+contact: 'dmdemuth@gmail.com'
 
 # Navigation ------------------------------------------------
 #
